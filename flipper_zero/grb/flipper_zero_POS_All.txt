@@ -1,0 +1,29 @@
+### Module positions - created on 2026-10-26 14:25
+### Printed by pcb_positions plugin
+## Unit = mm, Angle = deg.
+## Pcb Height 56.050mm, Pcb Width 100.050mm [based on Edge bounding box]
+## Side : ALL
+## Board Aux Origin: 0.000mm ,0.000mm
+# Ref         Val                 Package                       PosX       PosY       Pin1_PosX  Pin1_PosY    Rot     Side      Type
+C1            2200uF              CP_Radial_D14.0mm_P5.00mm     130.7145   -76.5355   130.7145   -76.5355      4.5    bottom    THD
+U2            XL3608_Boost_Module XL3608_Boost_Module           153.7500   -75.7500   165.0648   -80.0000      9.0    bottom    SMD
+J3            Ebyte_E01-ML01DP5   Ebyte_E01-ML01DP5             166.8500   -75.4975   166.8500   -74.2475      9.0    top       SMD
+J4            Ebyte_E22-400T22D   Ebyte_E22-400T22D             125.7000   -79.4000   125.7000   -81.0500      9.0    top       SMD
+J5            Ebyte_E22-900T22D   Ebyte_E22-900T22D             103.7900   -79.4000   103.7900   -81.0500      9.0    top       SMD
+J6            PN532_NFC_V3_I2C    PinSocket_1x04_P2.54mm_Vert.. 176.1941   -107.8059  176.1941   -107.8059    -4.5    top       THD
+J7            HC-05_ZS-040        HC-05_ZS-040                  138.6500   -78.3375   138.6500   -76.6875     -9.0    top       SMD
+J1            LCD_3.5Inch         JST_GH_SM04B-GHS-TB_1x04-1M.. 164.5000   -117.5000  161.8660   -117.5177     4.5    top       SMD
+U1            ESP32-P4-Core-DEV.. ESP32-P4-Core-DEV-KIT         110.2700   -97.2000   86.1400    -109.9000     9.0    top       THD
+R1            30K                 R_Axial_DIN0207_L6.3mm_D2.5.. 161.5600   -110.2500  161.5600   -110.2500    18.0    top       THD
+BT1           1042                1042_17e5a930__BAT_1042       125.6000   -96.5000   0.0000     0.0000        0.0    bottom    THD
+R2            7.5K                R_Axial_DIN0207_L6.3mm_D2.5.. 148.7590   -110.2458  148.7590   -110.2458    18.0    top       THD
+## End
+## 38 SMD pads
+## 55 TH pads
+## 0 Virtual pads
+## 4 Top TH modules
+## 2 Bot TH modules
+## 5 Top SMD modules
+## 1 Bot SMD modules
+## 0 Top Virtual modules
+## 0 Bot Virtual modules

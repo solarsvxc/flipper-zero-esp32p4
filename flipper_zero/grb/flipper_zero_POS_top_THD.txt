@@ -1,0 +1,12 @@
+### Module positions - created on 2026-10-26 14:25
+### Printed by pcb_positions plugin
+## Unit = mm, Angle = deg.
+## Pcb Height 56.050mm, Pcb Width 100.050mm [based on Edge bounding box]
+## Side : top
+## Board Aux Origin: 0.000mm ,0.000mm
+# Ref         Val                 Package                       PosX       PosY       Pin1_PosX  Pin1_PosY    Rot     Side      Type
+J6            PN532_NFC_V3_I2C    PinSocket_1x04_P2.54mm_Vert.. 176.1941   -107.8059  176.1941   -107.8059    -4.5    top       THD
+U1            ESP32-P4-Core-DEV.. ESP32-P4-Core-DEV-KIT         110.2700   -97.2000   86.1400    -109.9000     9.0    top       THD
+R1            30K                 R_Axial_DIN0207_L6.3mm_D2.5.. 161.5600   -110.2500  161.5600   -110.2500    18.0    top       THD
+R2            7.5K                R_Axial_DIN0207_L6.3mm_D2.5.. 148.7590   -110.2458  148.7590   -110.2458    18.0    top       THD
+## End

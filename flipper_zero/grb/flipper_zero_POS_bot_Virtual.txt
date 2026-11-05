@@ -1,0 +1,8 @@
+### Module positions - created on 2026-10-26 14:25
+### Printed by pcb_positions plugin
+## Unit = mm, Angle = deg.
+## Pcb Height 56.050mm, Pcb Width 100.050mm [based on Edge bounding box]
+## Side : bottom
+## Board Aux Origin: 0.000mm ,0.000mm
+# Ref         Val                 Package                       PosX       PosY       Pin1_PosX  Pin1_PosY    Rot     Side      Type
+## End

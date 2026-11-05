@@ -1,4 +1,4 @@
 (fp_lib_table
-  (lib (name "ESP32-P4-Core-DEV-KIT")(type "KiCad")(uri "${KIPRJMOD}/ESP32-P4-Core-DEV-KIT.pretty")(options "")(descr "Waveshare ESP32-P4-Core-DEV-KIT carrier footprint"))
+  (lib (name "ESP32-S3-DevKitC-N16R8")(type "KiCad")(uri "${KIPRJMOD}/ESP32-S3-DevKitC-N16R8.pretty")(options "")(descr "44-pin ESP32-S3-WROOM-1-N16R8 carrier footprint"))
   (lib (name "Module_Boards")(type "KiCad")(uri "${KIPRJMOD}/Module_Boards.pretty")(options "")(descr "Project module board footprints"))
 )

@@ -1,0 +1,13 @@
+### Module positions - created on 2026-10-26 14:25
+### Printed by pcb_positions plugin
+## Unit = mm, Angle = deg.
+## Pcb Height 56.050mm, Pcb Width 100.050mm [based on Edge bounding box]
+## Side : top
+## Board Aux Origin: 0.000mm ,0.000mm
+# Ref         Val                 Package                       PosX       PosY       Pin1_PosX  Pin1_PosY    Rot     Side      Type
+J3            Ebyte_E01-ML01DP5   Ebyte_E01-ML01DP5             166.8500   -75.4975   166.8500   -74.2475      9.0    top       SMD
+J4            Ebyte_E22-400T22D   Ebyte_E22-400T22D             125.7000   -79.4000   125.7000   -81.0500      9.0    top       SMD
+J5            Ebyte_E22-900T22D   Ebyte_E22-900T22D             103.7900   -79.4000   103.7900   -81.0500      9.0    top       SMD
+J7            HC-05_ZS-040        HC-05_ZS-040                  138.6500   -78.3375   138.6500   -76.6875     -9.0    top       SMD
+J1            LCD_3.5Inch         JST_GH_SM04B-GHS-TB_1x04-1M.. 164.5000   -117.5000  161.8660   -117.5177     4.5    top       SMD
+## End

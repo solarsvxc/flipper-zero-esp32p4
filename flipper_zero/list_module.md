@@ -1,12 +1,16 @@
 # List module
 
-e22t400d
+ESP32-S3 DevKitC-compatible 44-pin (ESP32-S3-WROOM-1-N16R8)
 
-e22t900d
+CC1101 433 MHz (E07-400M10S carrier)
+
+CC1101 900 MHz (E07-900M10S carrier)
 
 nrf24l01 ebyte
 
-IR
+IR A73B transmitter
+
+IR receiver 38 kHz
 
 bluetooth
 
@@ -23,10 +27,12 @@ XL3608 boost
 
 | Module name               | Count | Price |
 | ------------------------- | ----- | ----- |
-| e22t400d                  | 1     | 0     |
-| e22t900d                  | 1     | 0     |
+| ESP32-S3 N16R8 DevKit     | 1     | -     |
+| CC1101 433 MHz            | 1     | 0     |
+| CC1101 900 MHz            | 1     | 0     |
 | nrf24l01 ebyte            | 1     | 0     |
-| IR                        | 1     | 24K   |
+| IR A73B transmitter       | 1     | -     |
+| IR receiver 38 kHz        | 1     | -     |
 | bluetooth                 | 1     | 80K   |
 | sạc 2s                    | 1     | 30K   |
 | báo pin                   | 1     | 99K   |

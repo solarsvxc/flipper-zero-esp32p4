@@ -2,6 +2,8 @@
 .planning/
 tmp/
 **/.history/
+__pycache__/
+*.pyc
 
 # KiCad local state and backups
 *.kicad_prl
